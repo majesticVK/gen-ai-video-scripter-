@@ -11,7 +11,7 @@ OpenCV video rendering
 
 Built for experimenting with Generative AI + Visual Pipelines.
 
-## ✨ Key Features
+##  Key Features
 
 ✔️ Storyboard Generation
 Generate structured multi-scene storyboards from simple prompts
@@ -28,9 +28,9 @@ Combines frames into videos using OpenCV
 ✔️ Interactive UI
 Simple and clean interface built with Streamlit
 
-## 🧠 Pipeline Architecture
+##  Pipeline Architecture
 User Input → LLM (Storyboard) → Image Generation → OpenCV → Final Video
-🖥️ Project Structure
+ Project Structure
 
 
 ├── app.py          # Streamlit interface
@@ -43,12 +43,12 @@ User Input → LLM (Storyboard) → Image Generation → OpenCV → Final Video
 
 ├── requirements.txt
 
-## ⚙️ Installation
+## Installation
 
 git clone https://github.com/your-username/ai-video-generator.git
 cd ai-video-generator
 pip install -r requirements.txt
-🔑 Environment Setup
+ Environment Setup
 
 ## Create a .env file:
 
@@ -56,13 +56,13 @@ STABILITY_API_KEY=your_key
 
 GROQ_API_KEY=your_key
 
-## ▶️ Run the App
+##  Run the App
 
 streamlit run app.py
 
  
 
-## 🎬 Example Workflow
+## Example Workflow
 
 Input
 
