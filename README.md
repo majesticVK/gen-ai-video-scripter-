@@ -80,7 +80,7 @@ Final video
 
 
 
-## ⚠️ Limitations
+## Limitations
 
 Depends on external APIs
 
@@ -90,7 +90,7 @@ Static frames (no animation yet)
 
 
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 LangChain – LLM orchestration
 
